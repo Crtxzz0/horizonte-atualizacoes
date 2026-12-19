@@ -1,21 +1,28 @@
 # Horizonte
 
-Navegador para Windows com Modo Gaming, proteção contra anúncios e rastreadores e uma Nova aba personalizável. Este é o repositório oficial de instaladores e atualizações.
+Navegador para Windows com Modo Gaming, proteção contra anúncios e rastreadores e uma Nova janela personalizável. Este é o repositório oficial de instaladores e atualizações.
 
-**[Descarregar o Horizonte 0.8.37 para Windows x64](https://crtxzz0.github.io/horizonte-atualizacoes/Horizonte-0.8.37-x64.msi)**
+**[Descarregar o Horizonte 0.8.41 para Windows x64](https://crtxzz0.github.io/horizonte-atualizacoes/Horizonte-0.8.41-x64.msi)**
 
 ## Instalar e atualizar
 
 1. Descarrega o instalador **MSI** através do link acima.
 2. Abre o ficheiro no Windows e segue os passos do instalador.
-3. Se já tens o Horizonte instalado, abre **Configurações → Atualizar Horizonte** para procurar uma nova versão.
+3. Se já tens o Horizonte instalado, abre **Configurações → Atualizações → Atualizar Horizonte** para procurar uma nova versão.
+
+## Novidades da versão 0.8.41
+
+- Escolhe o perfil Equilibrado, Gaming ou Economia em **Configurações → Desempenho**.
+- Ao restaurar uma sessão, as janelas em espera carregam quando as selecionas. Podes desativar esta opção em Desempenho.
+- Abre o Cantinho com **Ctrl+G** para ver lançamentos, promoções e notícias. Usa **F9** para mostrar a barra lateral.
+- Importa favoritos e histórico e sincroniza dados manualmente com um ficheiro cifrado em **Configurações → Perfis e importação**.
 
 ## Funcionalidades
 
-- **Modo Gaming:** suspende abas inativas e mantém ativas as abas fixadas, com áudio ou com downloads.
+- **Modo Gaming:** suspende janelas inativas e mantém ativas as janelas fixadas, com áudio ou com downloads.
 - **Proteção por site:** consulta os pedidos bloqueados e gere as exceções pelo escudo na barra de endereço.
-- **Nova aba personalizável:** usa as paisagens 4K incluídas ou as tuas fotografias. Podes mover e ocultar a pesquisa e os widgets.
-- **Espaços de trabalho:** guarda um conjunto de abas com um ponto de retoma para voltares ao que estavas a fazer.
+- **Nova janela personalizável:** usa as paisagens 4K incluídas ou as tuas fotografias. Podes mover e ocultar a pesquisa e os widgets.
+- **Espaços de trabalho:** guarda um conjunto de janelas com um ponto de retoma para voltares ao que estavas a fazer.
 
 ## Canal de atualização
 
