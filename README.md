@@ -2,15 +2,22 @@
 
 Navegador para Windows com Modo Gaming, proteção contra anúncios e rastreadores e uma Nova janela personalizável. Este é o repositório oficial de instaladores e atualizações.
 
-**[Descarregar o Horizonte 0.8.43 para Windows x64](https://crtxzz0.github.io/horizonte-atualizacoes/Horizonte-0.8.43-x64.msi)**
+**[Descarregar o Horizonte 0.8.44 para Windows x64](https://crtxzz0.github.io/horizonte-atualizacoes/Horizonte-0.8.44-x64.msi)**
 
 ## Instalar e atualizar
 
 1. Descarrega o instalador **MSI** através do link acima.
 2. Abre o ficheiro no Windows e segue os passos do instalador.
-3. Se já tens o Horizonte instalado, abre **Configurações → Atualizações → Atualizar Horizonte** para procurar a versão 0.8.43.0 sem executar novamente o MSI.
+3. Se já tens o Horizonte instalado, abre **Configurações → Atualizações → Atualizar Horizonte** para procurar a versão 0.8.44.0 sem executar novamente o MSI.
 
-## Novidades da versão 0.8.43
+## Novidades da versão 0.8.44
+
+- Bloqueio reforçado de novas janelas e pop-ups, incluindo pedidos iniciados por cliques em anúncios.
+- Contador de novas janelas bloqueadas e permissão por site no escudo.
+- Para abrir uma ligação manualmente, usa o menu do botão direito; alguns serviços de autenticação podem exigir uma exceção para o site.
+- Verificação de anúncios tardios na aba visível, sem criar processos adicionais.
+
+## Melhorias anteriores (0.8.43)
 
 - Definições reorganizadas e modo Leve para computadores com menos memória.
 - Bloqueador nativo em C#, sem processo Node.js.
@@ -33,3 +40,4 @@ O `manifesto.json` e os ficheiros `.zip` são usados pelo atualizador integrado.
 ## Apoio
 
 Para reportar um problema, usa as [Issues do GitHub](https://github.com/Crtxzz0/horizonte-atualizacoes/issues). Indica a versão do Horizonte, a versão do Windows e os passos para reproduzir o problema. Evita incluir dados pessoais nas capturas ou nos registos.
+
